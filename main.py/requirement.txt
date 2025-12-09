@@ -1,0 +1,6 @@
+SpeechRecognition
+pyaudio
+openai
+numpy
+requests
+python-dotenv
